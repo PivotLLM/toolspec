@@ -1,3 +1,7 @@
+# Moved
+
+This repo has moved into https://github.com/BisonNine/agent
+
 # toolspec
 
 `github.com/PivotLLM/toolspec` is the shared, transport-neutral **tool contract**
